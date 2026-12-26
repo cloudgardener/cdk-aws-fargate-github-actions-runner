@@ -39,3 +39,25 @@ new GithubActionsRunner(stack, "runner", {
   runnerContext: context,
 });
 ```
+
+## Compatibility
+
+| Dependency       | Supported versions |
+| ---------------- | ------------------ |
+| `aws-cdk-lib`    | `^2.80.0`          |
+| `constructs`     | `^10.5.0`          |
+| Node.js          | `>= 20.0.0`        |
+
+The build and the tests run against the lowest `aws-cdk-lib` and `constructs` versions listed here.
+
+## Development
+
+The project is managed with [projen](https://projen.io) and the
+[`@nikovirtala/projen-constructs`](https://github.com/nikovirtala/projen-constructs) project type. Change the
+configuration in `.projenrc.ts` and run `pnpm exec projen`. Do not edit the generated files.
+
+```bash
+pnpm install
+pnpm exec projen build   # compile, test and package
+```
+

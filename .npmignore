@@ -23,6 +23,8 @@ biome.jsonc
 mise.toml
 /coverage/
 vitest.config.ts
+/Brewfile
+/pnpm-workspace.yaml
 /.gitattributes
 /.projenrc.ts
 /projenrc

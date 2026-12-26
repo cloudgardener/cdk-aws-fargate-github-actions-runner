@@ -50,4 +50,10 @@ const project = new AwsCdkConstructLibraryProject({
     keywords: ["aws", "cdk", "aws-cdk", "fargate", "github", "github-actions", "runner"],
 });
 
+/*
+ * The library does not exclude these files from the package (the 1.0.739 release did not contain
+ * them). The construct needs only lib/ and image/.
+ */
+project.npmignore?.exclude("/Brewfile", "/pnpm-workspace.yaml");
+
 project.synth();

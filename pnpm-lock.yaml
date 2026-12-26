@@ -33,13 +33,13 @@ importers:
         specifier: ~6.0.3
         version: 6.0.29(supports-color@7.2.0)
       jsii-diff:
-        specifier: ^1.127.0
+        specifier: ^1.501.0
         version: 1.501.0(supports-color@7.2.0)
       jsii-docgen:
         specifier: ^10.5.0
         version: 10.14.0(jsii-rosetta@6.0.31(supports-color@7.2.0))
       jsii-pacmak:
-        specifier: ^1.127.0
+        specifier: ^1.145.0
         version: 1.145.0(jsii-rosetta@6.0.31(supports-color@7.2.0))
       jsii-rosetta:
         specifier: ~6.0.3

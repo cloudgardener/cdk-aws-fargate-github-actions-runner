@@ -4,7 +4,7 @@
 
 ### GithubActionsRunner <a name="GithubActionsRunner" id="@cloudgardener/cdk-aws-fargate-github-actions-runner.GithubActionsRunner"></a>
 
-- *Implements:* aws-cdk-lib.aws_ec2.IConnectable
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.aws_ec2.IConnectable
 
 #### Initializers <a name="Initializers" id="@cloudgardener/cdk-aws-fargate-github-actions-runner.GithubActionsRunner.Initializer"></a>
 

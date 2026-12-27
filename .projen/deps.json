@@ -67,12 +67,12 @@
     },
     {
       "name": "aws-cdk-lib",
-      "version": "^2.80.0",
+      "version": "^2.278.0",
       "type": "peer"
     },
     {
       "name": "constructs",
-      "version": "^10.5.0",
+      "version": "^10.8.1",
       "type": "peer"
     }
   ],

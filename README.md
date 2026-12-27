@@ -44,8 +44,8 @@ new GithubActionsRunner(stack, "runner", {
 
 | Dependency       | Supported versions |
 | ---------------- | ------------------ |
-| `aws-cdk-lib`    | `^2.80.0`          |
-| `constructs`     | `^10.5.0`          |
+| `aws-cdk-lib`    | `^2.278.0`         |
+| `constructs`     | `^10.8.1`          |
 | Node.js          | `>= 20.0.0`        |
 
 The build and the tests run against the lowest `aws-cdk-lib` and `constructs` versions listed here.
